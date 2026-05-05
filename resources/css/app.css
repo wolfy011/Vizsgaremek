@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ============================= */
+/* GLOBAL THEME */
+/* ============================= */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #2b2f36; /* softer gray */
+    color: #c9ced6; /* soft gray text */
+}
+
+/* Main content area */
+main {
+    background-color: #2f343c; /* slightly lighter gray */
+    min-height: 100vh;
+}
+
+/* ============================= */
+/* PAGE LAYOUT */
+/* ============================= */
+
+.page-container {
+    padding: 25px;
+    max-width: 1100px;
+    margin: 0 auto; /* centers content */
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* ============================= */
+/* GRID LAYOUT */
+/* ============================= */
+
+.card-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px; /* IMPORTANT */
+}
+
+
+/* Responsive (mobile) */
+@media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================= */
+/* CARDS */
+/* ============================= */
+
+.card {
+    background-color: #3a3f46;
+    border: 2px solid #6ee7b7; /* brighter border for visibility */
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 180px;
+
+    display: flex;
+    flex-direction: column; /* keep ONLY this */
+    justify-content: space-between;
+
+    transition: 0.2s ease;
+    margin-bottom: 18px; /* space between cards */
+}
+
+.card:hover {
+    background-color: #424750;
+    transform: translateY(-2px);
+}
+
+
+/* Card title */
+
+.card-title {
+    font-size: 18px;
+    font-weight: 500;
+    color: #d7dbe1; /* softer than white */
+}
+
+
+/* Card content */
+
+.card-content {
+    color: #b8bec7;
+    margin-top: 10px;
+}
+
+
+/* Card footer */
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* Links */
+
+a {
+    color: #cdd3db;
+}
+
+a:hover {
+    color: #e1e5ea;
+}
+
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #d7dbe1;
+}
+
+
+/* Buttons */
+
+.btn {
+    background-color: #4b515a;
+    color: #d7dbe1;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #5a616b;
+}
+
+.dashboard-bg {
+    background-color: #2f3338 !important;
+}
